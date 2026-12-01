@@ -17,7 +17,7 @@
     "postversion": "git commit --amend -m \"Bump to version v$npm_package_version\""
   },
   "devDependencies": {
-    "@types/node": "^25.9.9",
+    "@types/node": "^25.9.12",
     "prettier": "^3.9.10",
     "stylelint": "^17.16.0",
     "stylelint-config-concentric-order": "^5.5.0",
